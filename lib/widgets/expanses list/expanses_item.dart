@@ -23,7 +23,7 @@ class expansesItem extends StatelessWidget {
               ),
               // 🐞 BUG: alawys icon money 
               child: Icon(
-                Icons.money,
+                categoryicon[expanses.category],
                 color: Theme.of(context).colorScheme.primary,
               ),
             ),
