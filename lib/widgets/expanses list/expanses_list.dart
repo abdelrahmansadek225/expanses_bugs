@@ -22,8 +22,8 @@ class ExpansesList extends StatelessWidget {
         background: Container(
           color: Colors.red,
         ),
-        // 🐞 BUG: always delete first element
-        onDismissed: (direction) => onRemoveExpanses(expanses[0]),
+        //  BUG4: 
+        onDismissed: (direction) => onRemoveExpanses(expanses[index]),
         child: expansesItem(expanses: expanses[index]),
       ),
     );
